@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>行星时间 Planetary Hours · 占星行星时计算与择时工具 | Astro Clock</title>
+    <meta name="description" content="行星时间 Planetary Hours：基于迦勒底星序的行星时计算工具，含实时行星时钟、全天时间轴、占星择时、七天计划、时段笔记与日历导出，完全离线，支持 35 种语言。Planetary hours calculator & electional astrology timing — fully offline.">
+    <meta name="keywords" content="行星时间, 行星时, 占星, 择时, 行星小时, 迦勒底星序, 占星工具, 七天计划, planetary hours, planetary hours calculator, astro clock, electional astrology, chaldean order">
+    <!-- 部署后建议补充 canonical：<link rel="canonical" href="https://你的域名/"> -->
+    <!-- Open Graph / Twitter 卡片：og:image 部署后建议换成绝对地址并改用商店截图 -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Planetary Hours 行星时间 — Chaldean Planetary Hours & Astro Timing">
+    <meta property="og:description" content="Live planetary hours, electional timing, a seven-day planner, hour notes and calendar export. Fully offline, 35 languages. 行星时计算·占星择时·七天计划。">
+    <meta property="og:image" content="assets/images/appicon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Planetary Hours 行星时间 — Astro Clock">
+    <meta name="twitter:description" content="Chaldean planetary hours calculator with electional timing, seven-day planner, hour notes and calendar export. Fully offline.">
+    <meta name="twitter:image" content="assets/images/appicon.png">
+    <link rel="icon" type="image/png" href="assets/images/appicon.png">
+    <link rel="apple-touch-icon" href="assets/images/appicon.png">
+    <meta name="apple-itunes-app" content="app-id=6757678864">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Planetary Hours - Astro Clock",
+        "alternateName": "行星时间",
+        "operatingSystem": "iOS, watchOS",
+        "applicationCategory": "Utilities",
+        "applicationSubCategory": "Lifestyle",
+        "inLanguage": ["en", "zh", "ja", "ko", "ar", "ru", "es", "fr", "de", "pt"],
+        "offers": {
+            "@type": "Offer",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "url": "https://apps.apple.com/app/id6757678864"
+        },
+        "url": "https://apps.apple.com/app/id6757678864",
+        "description": "Planetary Hours divides day and night into 12 planetary hours each, ruled by the seven classical planets in Chaldean order. Live clock, full-day timeline, electional timing, seven-day planner, hour notes with backup, calendar export and hour reminders — fully offline, 35 languages."
+    }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-lang="en">
+
+    <!-- 导航 -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="brand" href="#top">
+                <img class="brand-logo" src="assets/images/appicon.png" alt="Planetary Hours app icon">
+                <span class="lzh">行星时间</span>
+                <span class="len">Planetary Hours</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features"><span class="lzh">功能</span><span class="len">Features</span></a>
+                <a href="#shots"><span class="lzh">截图</span><span class="len">Screenshots</span></a>
+                <a href="#v13"><span class="lzh">1.3 新功能</span><span class="len">What's New</span></a>
+                <a href="#faq"><span class="lzh">常见问题</span><span class="len">FAQ</span></a>
+                <a class="nav-cta" href="https://apps.apple.com/app/id6757678864" target="_blank" rel="noopener"><span class="lzh">App Store 下载</span><span class="len">Download</span></a>
+            </div>
+            <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="top">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow lzh">基于迦勒底星序的正统计时体系</span>
+                <span class="eyebrow len">The Authentic Chaldean Time System</span>
+                <h1>
+                    <span class="lzh">让每一天<br>跟随<span class="glow">七颗行星</span>的节奏</span>
+                    <span class="len">Let Your Days Follow<br>the <span class="glow">Seven Planets</span></span>
+                </h1>
+                <p class="lead">
+                    <span class="lzh">行星时间依据日出日落，把昼夜各分为 12 个行星时段，由土星、木星、火星、太阳、金星、水星、月亮轮流守护。规划活动、记录感受、导出日历——全部离线完成。</span>
+                    <span class="len">Planetary Hours divides day and night into 12 planetary hours each, ruled in turn by Saturn, Jupiter, Mars, the Sun, Venus, Mercury and the Moon. Plan, note and export to your calendar — fully offline.</span>
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="https://apps.apple.com/app/id6757678864" target="_blank" rel="noopener">
+                        <span class="lzh">App Store 下载</span>
+                        <span class="len">Download on the App Store</span>
+                    </a>
+                    <a class="btn btn-ghost" href="#v13">
+                        <span class="lzh">了解 1.3 新功能</span>
+                        <span class="len">See What's New in 1.3</span>
+                    </a>
+                </div>
+                <p class="hero-note">
+                    <span class="lzh">完全离线 · 不收集任何数据 · 无账户无追踪</span>
+                    <span class="len">Fully offline · No data collection · No account, no trackers</span>
+                </p>
+            </div>
+            <div class="phone">
+                <img src="assets/images/shot-home.jpg" alt="当前行星时段界面">
+            </div>
+        </div>
+    </header>
+
+    <!-- 数据条 -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat"><b>24</b><span class="lzh">每日行星时段</span><span class="len">planetary hours daily</span></div>
+                <div class="stat"><b>9</b><span class="lzh">择时活动类别</span><span class="len">activity categories</span></div>
+                <div class="stat"><b>35</b><span class="lzh">支持语言</span><span class="len">supported languages</span></div>
+                <div class="stat"><b>100%</b><span class="lzh">离线运行</span><span class="len">offline</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能 -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker"><span class="lzh">核心功能</span><span class="len">Core Features</span></span>
+                <h2><span class="lzh">一套工具，装下整门占星计时术</span><span class="len">One App, the Whole Art of Planetary Timing</span></h2>
+                <p><span class="lzh">从实时时钟到一周规划，每个环节都围绕七曜展开。</span><span class="len">From the live clock to weekly planning, everything orbits the seven classical planets.</span></p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--sun)">☉</div>
+                    <h3><span class="lzh">实时行星时钟</span><span class="len">Live Planetary Clock</span></h3>
+                    <p><span class="lzh">当前守护行星、剩余时间与进度环一目了然，时段切换即刻可感。</span><span class="len">Ruling planet, remaining time and a progress ring, always in view.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--mercury)">☿</div>
+                    <h3><span class="lzh">全天时间轴</span><span class="len">Full-Day Timeline</span></h3>
+                    <p><span class="lzh">24 个时段按昼夜排列，点击任意时段查看详情并设置提醒。</span><span class="len">All 24 hours of day and night, tap any hour for details and reminders.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--jupiter)">♃</div>
+                    <h3><span class="lzh">择时推荐</span><span class="len">Electional Timing</span></h3>
+                    <p><span class="lzh">9 大活动类别（商务、爱情、旅行、灵性等）给出理想、良好与应避开的时段。</span><span class="len">Nine activity categories rate each hour as ideal, good, or to avoid.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--moon)">☽</div>
+                    <h3><span class="lzh">日出日落精度</span><span class="len">Solar Precision</span></h3>
+                    <p><span class="lzh">高精度天文算法本地计算日出日落，精度通常在 1–2 分钟以内。</span><span class="len">High-precision sunrise and sunset computed locally, typically within 1–2 minutes.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--mars)">♂</div>
+                    <h3><span class="lzh">七天计划</span><span class="tag-new lzh">新</span><span class="tag-new len">New</span></h3>
+                    <p><span class="lzh">提前安排并保存一周的行星时，计划板随时查看与调整。</span><span class="len">Save the planetary hours you plan for the week ahead.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--venus)">♀</div>
+                    <h3><span class="lzh">时段笔记</span><span class="tag-new lzh">新</span><span class="tag-new len">New</span></h3>
+                    <p><span class="lzh">在任意时段随手记录当刻想法，支持备份与恢复，换机不丢。</span><span class="len">Write a note for any hour, with backup and restore built in.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--saturn)">♄</div>
+                    <h3><span class="lzh">日历导出</span><span class="tag-new lzh">新</span><span class="tag-new len">New</span></h3>
+                    <p><span class="lzh">把计划批量写入系统日历并逐条核对；仅写入权限，不读你已有的日程。</span><span class="len">Add plans to your calendar in bulk — write-only access, your events stay untouched.</span></p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="glyph" style="background: var(--glow)">✦</div>
+                    <h3><span class="lzh">时段提醒</span><span class="tag-new lzh">新</span><span class="tag-new len">New</span></h3>
+                    <p><span class="lzh">所选时段开始时本地通知你，重要时刻不再错过。</span><span class="len">Get a local notification when a chosen hour begins.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 截图 -->
+    <section class="section showcase" id="shots">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker"><span class="lzh">应用一览</span><span class="len">In the App</span></span>
+                <h2><span class="lzh">每颗行星，都有自己的颜色</span><span class="len">Every Planet Has Its Color</span></h2>
+            </div>
+            <div class="shots">
+                <figure class="shot reveal">
+                    <img src="assets/images/shot-home.jpg" alt="实时行星时钟">
+                    <figcaption><span class="lzh">实时行星时钟</span><span class="len">Live Clock</span></figcaption>
+                </figure>
+                <figure class="shot reveal">
+                    <img src="assets/images/shot-timeline.jpg" alt="全天时间轴">
+                    <figcaption><span class="lzh">全天时间轴</span><span class="len">Full-Day Timeline</span></figcaption>
+                </figure>
+                <figure class="shot reveal">
+                    <img src="assets/images/shot-elect.jpg" alt="择时推荐">
+                    <figcaption><span class="lzh">择时推荐</span><span class="len">Electional Timing</span></figcaption>
+                </figure>
+                <figure class="shot reveal">
+                    <img src="assets/images/shot-widgets.jpg" alt="主屏小组件">
+                    <figcaption><span class="lzh">主屏小组件</span><span class="len">Home Screen Widgets</span></figcaption>
+                </figure>
+                <figure class="shot reveal">
+                    <img src="assets/images/shot-themes.jpg" alt="七种行星配色">
+                    <figcaption><span class="lzh">七种行星配色</span><span class="len">7 Planetary Palettes</span></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1.3 新功能 -->
+    <section class="section v13" id="v13">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker" style="color: var(--glow)"><span class="lzh">1.3 版本</span><span class="len">Version 1.3</span></span>
+                <h2><span class="lzh">从「看时间」到「用时间」</span><span class="len">From Watching Hours to Using Them</span></h2>
+                <p style="color: rgba(255,255,255,0.72)"><span class="lzh">1.3 带来四项全新能力与全新引导页，让行星时真正融入你的日程。</span><span class="len">Version 1.3 adds four new capabilities and a redesigned onboarding, bringing planetary hours into your real schedule.</span></p>
+            </div>
+            <div class="v13-grid">
+                <div class="v13-card reveal">
+                    <div class="glyph">🗓</div>
+                    <h3><span class="lzh">七天计划</span><span class="len">Seven-Day Planner</span></h3>
+                    <p><span class="lzh">提前一周排好要用的行星时，计划保存成板，随时回顾调整。</span><span class="len">Plan the week's planetary hours ahead and keep them on a board.</span></p>
+                </div>
+                <div class="v13-card reveal">
+                    <div class="glyph">📝</div>
+                    <h3><span class="lzh">时段笔记 + 备份</span><span class="len">Hour Notes + Backup</span></h3>
+                    <p><span class="lzh">为任何时段留下想法，一键备份与恢复，记录随身携带。</span><span class="len">Note any hour, back up and restore with one tap.</span></p>
+                </div>
+                <div class="v13-card reveal">
+                    <div class="glyph">📅</div>
+                    <h3><span class="lzh">日历导出</span><span class="len">Calendar Export</span></h3>
+                    <p><span class="lzh">批量写入系统日历，逐条核对；仅写权限，隐私无忧。</span><span class="len">Bulk-export to your calendar and verify each entry. Write-only, worry-free.</span></p>
+                </div>
+                <div class="v13-card reveal">
+                    <div class="glyph">🔔</div>
+                    <h3><span class="lzh">时段提醒</span><span class="len">Hour Reminders</span></h3>
+                    <p><span class="lzh">选定时段开始时本地通知，仪式与日程都准时开始。</span><span class="len">A local notification when your chosen hour begins.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Widget / Watch -->
+    <section class="section">
+        <div class="container duo">
+            <div class="duo-copy reveal">
+                <span class="kicker"><span class="lzh">桌面与手腕</span><span class="len">Home Screen &amp; Wrist</span></span>
+                <h2><span class="lzh">抬头即见的行星时</span><span class="len">Planetary Hours at a Glance</span></h2>
+                <p><span class="lzh">不用打开应用，行星时就在你目光所及之处。</span><span class="len">You don't need to open the app — the current hour is already in sight.</span></p>
+                <ul>
+                    <li><span class="lzh">主屏与锁定屏幕小组件：当前时段、剩余时间与下一时段</span><span class="len">Home &amp; Lock Screen widgets: current hour, remaining time and next up</span></li>
+                    <li><span class="lzh">待机模式（StandBy）专属大字时钟</span><span class="len">StandBy mode with an extra-large clock</span></li>
+                    <li><span class="lzh">Apple Watch 应用与表盘复杂功能，抬腕即看</span><span class="len">Apple Watch app and complications, right on your wrist</span></li>
+                    <li><span class="lzh">位置与配色更改自动同步到 Widget 与 Watch</span><span class="len">Location and color changes sync to widgets and Watch automatically</span></li>
+                </ul>
+            </div>
+            <div class="duo-visual reveal">
+                <div class="phone-small"><img src="assets/images/shot-widgets.jpg" alt="主屏小组件"></div>
+                <img class="watch" src="assets/images/shot-watch.png" alt="Apple Watch 界面">
+            </div>
+        </div>
+    </section>
+
+    <!-- 三步走 -->
+    <section class="section" style="background: linear-gradient(180deg, var(--bg), #f0e9fa)">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker"><span class="lzh">如何开始</span><span class="len">Get Started</span></span>
+                <h2><span class="lzh">三步，进入行星的节奏</span><span class="len">Three Steps into the Rhythm</span></h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step reveal">
+                    <h3><span class="lzh">选择你的地点</span><span class="len">Set Your Location</span></h3>
+                    <p><span class="lzh">定位或从内置城市库选择；不授权也能使用默认位置，日出日落本地计算。</span><span class="len">Use GPS or the built-in city list — all computed locally on device.</span></p>
+                </div>
+                <div class="step reveal">
+                    <h3><span class="lzh">读懂当前时段</span><span class="len">Read the Current Hour</span></h3>
+                    <p><span class="lzh">守护行星、关键词与推荐活动实时呈现，全天 24 段一目了然。</span><span class="len">Ruling planet, keywords and recommended activities, live.</span></p>
+                </div>
+                <div class="step reveal">
+                    <h3><span class="lzh">安排与记录</span><span class="len">Plan &amp; Note</span></h3>
+                    <p><span class="lzh">七天计划排日程、时段提醒准点叫你、日历导出同步系统、笔记记下感受。</span><span class="len">Plan your week, get reminded, export to calendar, note your feelings.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker"><span class="lzh">常见问题</span><span class="len">FAQ</span></span>
+                <h2><span class="lzh">你想知道的</span><span class="len">Good to Know</span></h2>
+            </div>
+            <div class="faq-list reveal">
+                <details>
+                    <summary><span class="lzh">什么是行星时间？</span><span class="len">What are planetary hours?</span></summary>
+                    <p><span class="lzh">行星时间是源于迦勒底占星术的古老计时系统：从日出到日落、日落到次日日出，各均分为 12 个行星时段，由七大古典行星按迦勒底星序轮流守护。时段长度随季节与纬度每日变化。</span><span class="len">An ancient Chaldean system: the time from sunrise to sunset, and sunset to next sunrise, is each divided into 12 planetary hours ruled by the seven classical planets in Chaldean order. Hour lengths vary daily with season and latitude.</span></p>
+                </details>
+                <details>
+                    <summary><span class="lzh">应用需要联网吗？会收集我的数据吗？</span><span class="len">Does it need the internet? Does it collect my data?</span></summary>
+                    <p><span class="lzh">完全不需要联网，也绝不收集：所有计算与存储都在设备本地完成，无账户、无分析 SDK、无追踪器。日历导出仅使用写入权限，不会读取你已有的日程。</span><span class="len">No internet at all, and no data collection: everything is computed and stored locally. No account, no analytics SDKs, no trackers. Calendar export is write-only and never reads your existing events.</span></p>
+                </details>
+                <details>
+                    <summary><span class="lzh">没有定位权限也能用吗？</span><span class="len">Can I use it without location permission?</span></summary>
+                    <p><span class="lzh">可以。拒绝定位后应用使用默认位置，你也可以从内置城市库手动选择城市并保存多个常用地点随时切换。</span><span class="len">Yes. Without location access the app falls back to a default location, and you can pick cities from the built-in database and save multiple places.</span></p>
+                </details>
+                <details>
+                    <summary><span class="lzh">时段笔记的备份存在哪里？</span><span class="len">Where are my hour-note backups?</span></summary>
+                    <p><span class="lzh">备份文件只在你主动导出时生成，保存到你选择的位置（如"文件"或 iCloud 云盘）；恢复时选择该文件即可，内容完全由你自己保管。</span><span class="len">A backup file is only created when you export it, saved wherever you choose (Files or iCloud Drive). Restore simply reads that file — your data stays in your hands.</span></p>
+                </details>
+                <details>
+                    <summary><span class="lzh">支持哪些设备和语言？</span><span class="len">Which devices and languages are supported?</span></summary>
+                    <p><span class="lzh">支持 iPhone 与 Apple Watch，含主屏/锁定屏幕 Widget 与表盘复杂功能；应用内提供 35 种语言，全部随系统本地化。</span><span class="len">iPhone and Apple Watch, with Home/Lock Screen widgets and complications. The app ships in 35 languages.</span></p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载 CTA -->
+    <section class="section cta" id="download">
+        <div class="container reveal">
+            <div class="planets-row" aria-hidden="true">
+                <span style="background: var(--saturn)">♄</span>
+                <span style="background: var(--jupiter)">♃</span>
+                <span style="background: var(--mars)">♂</span>
+                <span style="background: var(--sun)">☉</span>
+                <span style="background: var(--venus)">♀</span>
+                <span style="background: var(--mercury)">☿</span>
+                <span style="background: var(--moon)">☽</span>
+            </div>
+            <h2><span class="lzh">现在，把行星时装进口袋</span><span class="len">Put Planetary Hours in Your Pocket</span></h2>
+            <p><span class="lzh">App Store 免费下载，1.3 版本已上线七天计划、时段笔记、日历导出与时段提醒。</span><span class="len">Free on the App Store — version 1.3 brings the seven-day planner, hour notes, calendar export and reminders.</span></p>
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6757678864" target="_blank" rel="noopener">App Store</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="privacy.html"><span class="lzh">隐私政策</span><span class="len">Privacy Policy</span></a>
+                <a href="privacy_en.html"><span class="lzh">隐私政策（EN）</span><span class="len">Privacy (EN)</span></a>
+                <a href="support.html"><span class="lzh">技术支持</span><span class="len">Support</span></a>
+                <a href="support_en.html"><span class="lzh">技术支持（EN）</span><span class="len">Support (EN)</span></a>
+            </div>
+            <p>&copy; 2026 <span class="lzh">行星时间 Planetary Hours · 迦勒底星序，古今同律</span><span class="len">Planetary Hours · The Chaldean Order, timeless</span></p>
+        </div>
+    </footer>
+
+    <script>
+        // 标记 JS 可用（reveal 动画仅在此时启用）
+        document.documentElement.classList.add('js');
+
+        // 语言切换：优先用户手动选择；未选择时默认英文，中文系统环境则默认中文
+        (function () {
+            var btn = document.getElementById('langToggle');
+            var saved = null;
+            try { saved = localStorage.getItem('ph-lang'); } catch (e) {}
+            if (saved === 'en' || saved === 'zh') {
+                document.body.dataset.lang = saved;
+            } else {
+                var sys = (navigator.languages || [navigator.language || 'en']).join(',');
+                document.body.dataset.lang = /(^|,)\s*zh\b|-zh/i.test(sys) ? 'zh' : 'en';
+            }
+            function render() {
+                btn.textContent = document.body.dataset.lang === 'zh' ? 'EN' : '中文';
+                document.documentElement.lang = document.body.dataset.lang === 'zh' ? 'zh-CN' : 'en';
+            }
+            btn.addEventListener('click', function () {
+                var next = document.body.dataset.lang === 'zh' ? 'en' : 'zh';
+                document.body.dataset.lang = next;
+                try { localStorage.setItem('ph-lang', next); } catch (e) {}
+                render();
+            });
+            render();
+        })();
+
+        // 滚动进场动画
+        (function () {
+            var els = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                els.forEach(function (el) { el.classList.add('visible'); });
+                return;
+            }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            els.forEach(function (el) { io.observe(el); });
+        })();
+    </script>
+</body>
+</html>
